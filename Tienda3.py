@@ -12,7 +12,7 @@ app = Flask(__name__)
 DB = "ventas_v4.db"
 
 TOKEN = "AQUI_TU_TOKEN_DE_TELEGRAM"
-CHAT_ID = "1173922455"
+CHAT_ID = ""
 
 PRODUCTOS = [
     {"id": "P01", "nombre": "Laptop Pro 16", "cat": "Tecnología", "precio": 4850.0},
